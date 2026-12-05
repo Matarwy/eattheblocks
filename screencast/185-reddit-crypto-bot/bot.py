@@ -13,6 +13,8 @@ from bs4 import BeautifulSoup
 from imgurapi import get_gif
 
 
+import utils.transport
+import utils.session
 def querycmc():
     return demjson.decode(requests.get('https://coinmarketcap-nexuist.rhcloud.com/api/eth').text, decode_float=float)
 
