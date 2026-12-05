@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Decentralized Exchange (DEX) of the Ethereum Dapps In Motion course (Manning)",
   "scripts": {
-    "start": "node_modules/.bin/webpack-dev-server --open --mode development",
+    "start": "node init && node_modules/.bin/webpack-dev-server --open --mode development",
     "lint": "node_modules/.bin/solhint contracts/**/*.sol && node_modules/.bin/eslint app/**/*.js"
   },
   "keywords": [],
