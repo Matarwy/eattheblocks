@@ -7,7 +7,7 @@
     "test": "test"
   },
   "scripts": {
-    "start": "truffle exec scripts/price-watcher.js --network develop"
+    "start": "node init && truffle exec scripts/price-watcher.js --network develop"
   },
   "keywords": [],
   "author": "",
